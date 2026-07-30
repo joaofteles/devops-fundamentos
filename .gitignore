@@ -1,0 +1,16 @@
+# Logs gerados em execução
+*.log
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Pasta de backups gerados localmente
+backups/
+
+# Dados de teste
+dados_teste/
+
+# Ambientes virtuais
+venv/
+.venv/
